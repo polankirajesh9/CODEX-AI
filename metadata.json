@@ -1,0 +1,6 @@
+{
+  "name": "CODEX AI",
+  "description": "AI-powered online coding compiler, multi-language IDE, and Gemini programming assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
